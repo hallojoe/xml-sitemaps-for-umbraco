@@ -5,14 +5,14 @@
   "Tags": ["xml sitemaps", "sitemap", "meta", "seo"],
   "IssueTrackerUrl": "https://github.com/hallojoe/xml-sitemaps-for-umbraco/issues",
   "PackageType": "Package",
-  "LicenseTypes": ["MIT", "Free"],
-  "Category": "Headless",
+  "LicenseTypes": ["MIT"],
+  "Category": "",
   "AlternateCategory": "",
-  "AlternatePackageNames": ["XML Sitemaps for Umbraco" ],
+  "AlternatePackageNames": ["" ],
   "AuthorDetails": { 
     "Name": "Casper Korsgaard", 
     "ImageUrl": "https://avatars.githubusercontent.com/u/830813",
     "SyncContributorsFromRepository": false    
   },
-  "LookingForContributors": true
+  "LookingForContributors": false
 }
